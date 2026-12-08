@@ -278,7 +278,7 @@ var isPhone=!isTVua&&(/iPhone|iPod|Android.+Mobile|Mobi/i.test(UA)||(window.inne
 function boot(){if(editor&&!wantTV)renderStudio();else if(isPhone&&!wantTV)renderGuide();else startTV()}
 boot();
 
-var lastJSON=JSON.stringify(S);setInterval(function(){if(editor)return;loadData().then(function(d){var j=JSON.stringify(d);if(j!==lastJSON){lastJSON=j;S=d;applyTheme()}}).catch(function(){})},5*60*1000);
+var lastJSON=JSON.stringify(S);setInterval(function(){if(editor)return;loadData().then(function(d){var j=JSON.stringify(d);if(j!==lastJSON){lastJSON=j;S=d;applyTheme()}}).catch(function(){})},30*1000);
 }
 })();
 </script>
