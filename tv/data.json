@@ -1,6 +1,6 @@
 {
  "theme": "dark",
- "lang": "sv",
+ "lang": "en",
  "rest": {
   "name": "Grillköket Lindesberg",
   "street": "Molinders väg 2",
@@ -73,46 +73,6 @@
    "start": "11:00",
    "end": "14:00",
    "seconds": 12
-  },
-  {
-   "id": "gos",
-   "title": "Gösplanka",
-   "body": "Gös med potatismos, sauterade grönsaker och räk- och dillsås. Glutenfri.",
-   "price": "229",
-   "kicker": "Fisk",
-   "image": "img/gos.jpg",
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "start": "14:00",
-   "end": "22:00",
-   "seconds": 8
-  },
-  {
-   "id": "kyckling",
-   "title": "Kycklingspett",
-   "body": "Kycklingspett med klyftpotatis, sauterade grönsaker, ajvar och tzatziki. Glutenfri.",
-   "price": "195",
-   "kicker": "Grill",
-   "image": "img/kyckling.jpg",
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "start": "14:00",
-   "end": "22:00",
-   "seconds": 8
   },
   {
    "id": "jul2026",
