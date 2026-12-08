@@ -75,26 +75,6 @@
    "seconds": 12
   },
   {
-   "id": "oxfile",
-   "title": "Black and White ",
-   "body": "Stekt potatis stekta grönsaker bacon lindat sparris rödvinsås och bearnaisesås ",
-   "price": "249",
-   "kicker": "À la carte",
-   "image": "img/oxfile.jpg",
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "start": "14:00",
-   "end": "22:00",
-   "seconds": 8
-  },
-  {
    "id": "gos",
    "title": "Gösplanka",
    "body": "Gös med potatismos, sauterade grönsaker och räk- och dillsås. Glutenfri.",
