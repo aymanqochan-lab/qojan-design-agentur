@@ -52,7 +52,7 @@
    "id": "veckans",
    "type": "week",
    "title": "Veckans lunch",
-   "wnum": "v.51",
+   "wnum": "v.50",
    "week": {
     "1": "Grillbiff med pommes bae sås , persilja smör",
     "2": "Grillade kycklingfile med potatis , dragonsås",
@@ -75,28 +75,6 @@
    "seconds": 12
   },
   {
-   "id": "jul2026",
-   "title": "Grillkökets Jultallrik",
-   "body": "",
-   "price": "159",
-   "kicker": "",
-   "image": null,
-   "video": "vid/jultallrik-2026.mp4",
-   "full": true,
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "start": "00:00",
-   "end": "00:00",
-   "seconds": 16
-  },
-  {
    "id": "burger",
    "title": "Månadens burgare",
    "body": "",
@@ -114,7 +92,7 @@
     5,
     6
    ],
-   "start": "00:00",
+   "start": "14:22",
    "end": "00:00",
    "seconds": 10
   }
