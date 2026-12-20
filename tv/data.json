@@ -52,15 +52,15 @@
    "id": "veckans",
    "type": "week",
    "title": "Veckans lunch",
-   "wnum": "v.50",
+   "wnum": "v.52",
    "week": {
-    "1": "Grillbiff med pommes bae sås , persilja smör",
-    "2": "Grillade kycklingfile med potatis , dragonsås",
-    "3": "Rödspätta med hemjord potatismos , remouladsås",
-    "4": "Raggmunk med stekt fläsk, lingon",
-    "5": "Helstekt fläskfilé med rotfrukter , pepparsås"
+    "1": "Wallenbergare med hemgjord potatismos, ärtor, brynt smör",
+    "2": "falukorv med stekt potatis, ägg",
+    "3": "ugnsbakad hokifilé med kokt potatis kall dillsås",
+    "4": "",
+    "5": ""
    },
-   "veg": "Falafel sallad med vafri sås",
+   "veg": "Halloumi sallad med vafri sås",
    "price": "",
    "image": null,
    "days": [
@@ -95,6 +95,24 @@
    "start": "14:22",
    "end": "00:00",
    "seconds": 10
+  },
+  {
+   "id": "lscbw21",
+   "title": "New dish",
+   "body": "",
+   "price": "",
+   "kicker": "",
+   "image": "img/lscbw21-1797803449234.jpg",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "start": "11:00",
+   "end": "15:00",
+   "seconds": 8
   }
  ],
  "screens": [
