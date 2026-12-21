@@ -57,11 +57,11 @@
     "1": "Wallenbergare med hemgjord potatismos, ärtor, brynt smör",
     "2": "falukorv med stekt potatis, ägg",
     "3": "ugnsbakad hokifilé med kokt potatis kall dillsås",
-    "4": "",
-    "5": ""
+    "4": "Stängt",
+    "5": "Öppet till 17:00"
    },
    "veg": "Halloumi sallad med vafri sås",
-   "price": "",
+   "price": "110",
    "image": null,
    "days": [
     1,
